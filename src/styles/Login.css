@@ -1,0 +1,41 @@
+.login-body {
+    background-color: #232325 !important;
+}
+
+.block-login {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.block-login h1 {
+    display: flex;
+    justify-content: center;
+    color:#D9D9D9;
+    font-size: 32px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 60px !important;
+}
+
+input {
+    background-color: #232325;
+    border-radius: 30px;
+    padding: 20px 30px;
+    border: 2px solid #e0e0e0;
+    font-size: 18px;
+    color:#D9D9D9;
+    width: 400px;
+    box-sizing: border-box;
+}
+
+.btn-login {
+    border-radius: 30px;
+    font-size: 20px;
+    padding: 17px 17px;
+}

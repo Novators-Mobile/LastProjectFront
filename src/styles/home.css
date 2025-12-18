@@ -1,0 +1,131 @@
+/* Home.css - Стили для главной страницы */
+
+.home-container {
+  display: flex;
+  width: 100%;
+}
+/* Контент главной страницы */
+.home-content {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 60px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Секция проектов */
+.home-content h2 {
+  font-size: 30px;
+  color: #232325;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.projects-section {
+  margin-top: 46px;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(389px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  position: relative;
+  width: 389px;
+  height: 262px;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-size: cover; /* растягиваем на всю карточку */
+  background-position: center; /* центрируем */
+  background-repeat: no-repeat; /* не повторяем */
+}
+
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 18px;
+    bottom: 0;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 500;
+    background-color: #232325;
+    box-sizing: border-box;
+    border-radius: 12px;
+}
+
+.project-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #888;
+}
+
+.project-status {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+}
+.delete-project {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  display: flex;
+  width: fit-content;
+  padding: 6px;
+  border-radius: 5px;
+  background-color: #FB8469;
+}
+.status-active {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-pending {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .add-project-btn {
+    align-self: stretch;
+    justify-content: center;
+  }
+  
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .main-navigation {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

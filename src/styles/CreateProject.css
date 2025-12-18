@@ -1,0 +1,304 @@
+/* CreateProject.css */
+.create-project-container {
+    padding: 40px;
+}
+
+.create-project-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.project-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 40px;
+}
+
+.upload-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.upload-card {
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.upload-card:hover {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+    border-color: rgba(102, 126, 234, 0.2);
+}
+
+.upload-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.upload-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.required {
+    color: #e74c3c;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.upload-area {
+    display: flex;
+    border: 3px dashed #ddd;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.upload-area:hover {
+    border-color: #667eea;
+    background: rgba(102, 126, 234, 0.05);
+}
+
+.upload-area.has-file {
+    border-color: #2ecc71;
+    border-style: solid;
+    background: rgba(46, 204, 113, 0.05);
+    min-height: auto;
+}
+
+.upload-icon {
+    margin-top: -5px;
+    font-size: 35px;
+    font-weight: 300;
+    color: #667eea;
+    line-height: 1;
+}
+
+.upload-text {
+    font-size: 18px;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.upload-hint {
+    font-size: 14px;
+    color: #7f8c8d;
+    margin: 0;
+    max-width: 300px;
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    padding: 16px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.file-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+.file-details {
+    flex-grow: 1;
+    text-align: left;
+}
+
+.file-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: #2c3e50;
+    margin-bottom: 4px;
+    word-break: break-all;
+}
+
+.file-size {
+    font-size: 14px;
+    color: #7f8c8d;
+}
+
+.remove-btn {
+    background: #e74c3c;
+    color: white;
+    width: fit-content;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.remove-btn:hover {
+    background: #c0392b;
+    transform: scale(1.1);
+}
+
+.actions-section {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.create-btn {
+    display: flex;
+    justify-content: center;
+    width: 146px;
+    background-color: #7EE588;
+    color: white;
+    margin-right: auto;
+    padding: 5px 10px;
+    font-size: 20px;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+.create-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(102, 126, 234, 0.4);
+}
+
+.create-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #95a5a6;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.upload-card {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.upload-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.upload-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.upload-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+    .create-project-container {
+        margin-left: 0;
+        padding: 20px;
+    }
+    
+    .create-project-content {
+        padding-top: 80px; /* Для фиксированного меню */
+    }
+}
+
+@media (max-width: 768px) {
+    .project-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    
+    .upload-card {
+        padding: 20px;
+    }
+    
+    .upload-header h3 {
+        font-size: 16px;
+    }
+    
+    .upload-area {
+        padding: 30px 15px;
+        min-height: 150px;
+    }
+    
+    .create-btn {
+        width: 100%;
+        padding: 14px 32px;
+    }
+    
+    .file-info {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+    
+    .file-details {
+        text-align: center;
+    }
+}
+
+/* Progress bar для загрузки файлов */
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: #ecf0f1;
+    border-radius: 3px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    border-radius: 3px;
+    transition: width 0.3s ease;
+}
+
+/* Валидация */
+.error-message {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Предупреждения */
+.file-warning {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
